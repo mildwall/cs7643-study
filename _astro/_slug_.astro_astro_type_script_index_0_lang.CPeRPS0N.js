@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/studio.CH6bYZ7n.js","_astro/studio-state.EdyI4VAA.js","_astro/store.CI8nAkRV.js","_astro/game.BejWlj1I.js","_astro/lab-controller.uROal7YA.js","_astro/lab.BgKcmflC.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper.DgZaMJ7m.js";document.querySelector(`[data-studio]`)?e(()=>import(`./studio.CH6bYZ7n.js`).then(e=>e.startStudio()),__vite__mapDeps([0,1,2,3,4])):document.querySelector(`.lab`)&&e(()=>import(`./lab.BgKcmflC.js`),__vite__mapDeps([5,4,2]));
